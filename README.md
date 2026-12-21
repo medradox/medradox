@@ -37,7 +37,7 @@ Engenheiro de Produção, MBA em Logística e Supply Chain, com experiência em 
 
 ## Experiência
 
-- **Especialista de Logística — Jotun** (07/2026 a 09/2026, Itaboraí, RJ): carteira de pedidos no ERP IFS, programação de embarques dedicados e fracionados, cotações e auditoria de fretes, reimplementação do TMS Lincros.
+- **Especialista de Logística — Jotun** (07/2026 a 09/2026, Itaboraí, RJ): reimplementação do TMS Lincros, interface com vendedores e transportadoras, automatização da verificação de estoque dos pedidos com aviso ao comercial, carteira de pedidos no ERP IFS, embarques dedicados e fracionados, cotações e auditoria de fretes.
 - **Analista de Dados — Refit Refinaria** (07/2025 a 07/2026, Rio de Janeiro, RJ): BI e Torre de Controle, dashboards de SLA, OTIF, custos e frota, com SQL Server, Databricks, Python, Microsoft Fabric, Power Apps e Power Automate.
 - **Analista de Logística — Frigocenter Distribuidora** (06/2024 a 12/2024, Niterói, RJ): KPIs, custos, rotas e fretes, com redução de até 15% nos custos de transporte.
 - **Assistente de Logística — Frigocenter Distribuidora** (07/2022 a 06/2024).
